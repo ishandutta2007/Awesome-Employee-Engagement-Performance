@@ -1,12 +1,38 @@
-# Awesome Employee Engagement & Performance 🌟
+![Awesome Employee Engagement & Performance Banner](assets/banner.svg)
 
-Top Employee Engagement & Performance platforms — featuring **Open-Source** solutions and **SaaS / Hosted Platforms**.
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Engagement-Performance/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Engagement-Performance?style=flat-square" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Engagement-Performance/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Employee-Engagement-Performance?style=flat-square" alt="GitHub forks" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome Employee Engagement & Performance
+
+A curated, SEO-friendly directory of the **best Open-Source and SaaS Employee Engagement & Performance Management platforms** — covering **OKRs, continuous feedback, 360-degree performance reviews, employee pulse surveys, recognition, and modern HRIS**.
 
 ---
 
-## SaaS / Hosted Platforms
+## 📋 Table of Contents
 
-Sorted by company size (Valuation / Revenue, descending).
+- [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS / Hosted Platforms](#-saas--hosted-platforms)
+- [🔓 Open-Source Platforms](#-open-source-platforms)
+- [⭐ Star History](#-star-history)
+- [☕ Support](#-support)
+
+---
+
+## 📈 Sector Overview & Market Dynamics
+
+The global **Employee Engagement & Performance Management Software** market is valued at approximately **$5.3 billion to $7.7 billion** combined (with Performance Management at ~$4.2B–$6.3B and Employee Engagement at ~$1.1B–$1.4B), growing at a **10%–15% CAGR**. The sector is **moderately fragmented**: while enterprise suites (Microsoft, Workday, SAP, Oracle) hold significant share among Fortune 500 organizations, the mid-market and SMB segments remain highly competitive with dozens of specialized best-of-breed and open-source solutions rather than a single winner-take-all monopoly.
+
+---
+
+## 💼 SaaS / Hosted Platforms
+
+Sorted by company size (**Valuation / Revenue**, descending).
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -23,11 +49,32 @@ Sorted by company size (Valuation / Revenue, descending).
 
 ---
 
-## Open-Source Platforms
+## 🔓 Open-Source Platforms
 
-- **[Frappe HR](https://github.com/frappe/hrms)** — Modern, open-source HR and payroll software with performance appraisals, employee lifecycle, and engagement tools.
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** — Comprehensive open-source HRIS featuring performance reviews, KPIs, and employee self-service.
-- **[Horilla](https://github.com/horilla-opensource/horilla)** — Free and open-source HRMS with OKRs, performance management, and employee feedback.
-- **[IceHrm](https://github.com/gamonoid/icehrm)** — Open-source HR management system supporting performance reviews, training, and employee tracking.
-- **[Sentrifugo](https://github.com/sapplica/sentrifugo)** — Free and open-source HRMS with appraisal management, feedback, and analytics.
-- **[MintHCM](https://github.com/minthcm/minthcm)** — Open-source Human Capital Management system with performance appraisal and employee onboarding.
+Sorted by **GitHub Stars** (descending).
+
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) — Modern, open-source HR and payroll software with performance appraisals, employee lifecycle, and engagement tools.
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub Repo stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) — Open-source time-tracking and workforce productivity platform for monitoring project performance and team utilization.
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub Repo stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) — Free and open-source HRMS with OKRs, performance management, and employee feedback.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Repo stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) — Comprehensive open-source HRIS featuring performance reviews, KPIs, and employee self-service.
+- **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub Repo stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers) — Open-source HR management system supporting performance reviews, training, and employee tracking.
+- **[Sentrifugo](https://github.com/sapplica/sentrifugo)** [![GitHub Repo stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers) — Free and open-source HRMS with appraisal management, feedback, and analytics.
+- **[MintHCM](https://github.com/minthcm/minthcm)** [![GitHub Repo stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers) — Open-source Human Capital Management system with performance appraisal and employee onboarding.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Engagement-Performance&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Engagement-Performance&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for visiting **Awesome Employee Engagement & Performance**! 🙏
+
+If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new open-source tools
+- 📢 **Sharing** it with your team and network
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
