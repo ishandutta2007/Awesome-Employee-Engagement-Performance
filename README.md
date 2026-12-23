@@ -3,7 +3,7 @@
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Employee-Engagement-Performance/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Engagement-Performance?style=flat-square" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Engagement-Performance/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Engagement-Performance?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Employee-Engagement-Performance/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Employee-Engagement-Performance?style=flat-square" alt="GitHub forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -51,7 +51,7 @@ Sorted by company size (**Valuation / Revenue**, descending).
 
 ## 🔓 Open-Source Platforms
 
-Sorted by **GitHub Stars** (descending).
+Sorted by **GitHub_Stars** (descending).
 
 - **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) — Modern, open-source HR and payroll software with performance appraisals, employee lifecycle, and engagement tools.
 - **[Kimai](https://github.com/kimai/kimai)** [![GitHub Repo stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) — Open-source time-tracking and workforce productivity platform for monitoring project performance and team utilization.
